@@ -165,7 +165,7 @@ const allQuestions = {
     },
     {
      question: "Where did this sound come from?",
-     image: "assets/images/toothless-dancing.gif", alt: "Toothless dancing",
+     image: "assets/images/toothless-dancing.gif", alt: "Toothless the Dragon dancing",
      sound: "assets/audio/driftveil_city.mp3",
             answers: [
                 { text: "Kirby", correct: false },
@@ -196,7 +196,7 @@ const allQuestions = {
     },
     {
          question: "What show did this bit come from?",
-         image: "assets/images/jon-hamm.gif", alt: "Jon Hamm",
+         image: "assets/images/jon-hamm.gif", alt: "Jon Hamm Dancing in Club",
             answers: [
                 { text: "The Sopranos", correct: false },
                 { text: "Your Friends & Neighbors", correct: true },
